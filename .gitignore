@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.out
+build/
+data/*.csv
+!data/sample_orders.csv
