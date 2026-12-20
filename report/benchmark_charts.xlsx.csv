@@ -1,0 +1,10 @@
+workload,D,,
+,,,
+Sum of height,Column Labels,,
+Row Labels,AVL,BST,Grand Total
+5000,12,1345,1357
+10000,13,2708,2721
+25000,14,6618,6632
+50000,15,13326,13341
+100000,16,26484,26500
+Grand Total,70,50481,50551
